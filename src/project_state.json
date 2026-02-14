@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Website project for ANANDVAN farmhouse (farmhouse website).",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Rustic farmhouse logo/wordmark with nature accents (anandvan-logo.dim_512x512.png)\n- Wide hero banner showing a serene farmhouse setting with greenery, warm golden-hour lighting (anandvan-hero.dim_1920x1080.png)\n- Gallery photo: cozy outdoor seating / lawn setup in warm earthy tones (anandvan-gallery-01.dim_1600x1200.png)\n- Gallery photo: farmhouse exterior with plants/trees, rustic vibe (anandvan-gallery-02.dim_1600x1200.png)\n- Gallery photo: evening ambience with lights/fairylights, inviting mood (anandvan-gallery-03.dim_1600x1200.png)\n- Simple map-style illustration background (no real map data) indicating “Location” concept with roads/landmarks icons (anandvan-location-illustration.dim_1600x900.png)\n- Favicon icon derived from the logo mark (anandvan-favicon.dim_64x64.png)\n- Open Graph preview image with logo + scenic background (anandvan-og.dim_1200x630.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-responsive-multi-page-marketing-website-for-anandvan-farmhouse-with-a-consistent-header-navigation-and-footer",
+      "title": "Create a responsive, multi-page marketing website for “ANANDVAN Farmhouse” with a consistent header navigation and footer.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-core-pages-sections-suitable-for-a-farmhouse-business-website-home-hero-highlights-about-amenities-gallery-location-how-to-reach-and-contact-booking-inquiry",
+      "title": "Implement core pages/sections suitable for a farmhouse business website: Home (hero + highlights), About, Amenities, Gallery, Location/How to Reach, and Contact/Booking Inquiry.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-contact-booking-inquiry-form-with-client-side-validation-that-can-be-submitted-via-a-mailto-link-no-third-party-email-integration-and-also-display-contact-details-phone-email-address-as-configurable-placeholders-in-code",
+      "title": "Add a Contact/Booking Inquiry form with client-side validation that can be submitted via a mailto: link (no third-party email integration), and also display contact details (phone, email, address) as configurable placeholders in code.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-define-and-apply-one-coherent-visual-theme-for-anandvan-farmhouse-across-the-site-colors-typography-spacing-buttons-cards-choose-a-distinct-style-appropriate-for-a-rustic-nature-farmhouse-brand-and-avoid-a-blue-purple-default-palette",
+      "title": "Define and apply one coherent visual theme for ANANDVAN Farmhouse across the site (colors, typography, spacing, buttons, cards). Choose a distinct style appropriate for a rustic/nature farmhouse brand and avoid a blue/purple default palette.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-basic-seo-and-sharing-metadata-for-the-website-title-description-favicon-and-open-graph-image-using-anandvan-farmhouse-branding",
+      "title": "Add basic SEO and sharing metadata for the website (title, description, favicon, and Open Graph image) using ANANDVAN Farmhouse branding.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-generate-required-static-images-and-render-them-as-static-assets-from-frontend-public-assets-generated-using-them-in-the-ui-hero-image-logo-and-a-small-set-of-gallery-images",
+      "title": "Generate required static images and render them as static assets from frontend/public/assets/generated, using them in the UI (hero image, logo, and a small set of gallery images).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for ANANDVAN farmhouse",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "ANANDVAN farmhouse",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

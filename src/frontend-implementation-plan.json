@@ -1,0 +1,240 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "ANANDVAN Farmhouse marketing website (frontend)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a responsive multi-page marketing site with a consistent header navigation and footer across all pages.",
+      "acceptanceCriteria": [
+        "Site includes a header with navigation and a footer visible on all pages.",
+        "Layout is responsive and usable on mobile, tablet, and desktop.",
+        "All user-facing text is in English and references “ANANDVAN Farmhouse” branding."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Create the app shell with client-side routing for all required pages and a shared Layout wrapper that renders a consistent header and footer on every route."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteLayout.tsx",
+          "operation": "create",
+          "description": "Implement the shared page layout used on all routes (header + main content + footer) with responsive spacing and container widths."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteHeader.tsx",
+          "operation": "create",
+          "description": "Create a responsive header with brand/logo and navigation links to Home, About, Amenities, Gallery, Location, and Contact (mobile menu included as needed). Use shadcn-ui components (e.g., Button, Sheet/DropdownMenu) to support accessible navigation UI; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteFooter.tsx",
+          "operation": "create",
+          "description": "Create a footer with ANANDVAN Farmhouse branding, quick links, and contact details (sourced from a shared constants/config file)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement core pages: Home, About, Amenities, Gallery (with lightbox), Location/How to Reach, and Contact.",
+      "acceptanceCriteria": [
+        "Users can navigate to Home, About, Amenities, Gallery, Location, and Contact from the main navigation.",
+        "Each page contains structured content blocks (headings, paragraphs, lists/cards) rather than placeholder lorem ipsum.",
+        "Gallery page displays a grid of images with a basic lightbox/preview interaction (modal view) or equivalent image enlargement."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the Home page with a hero section (uses the generated hero image), highlights, and clear calls-to-action leading to Contact/Booking Inquiry. Use shadcn-ui components (e.g., Card, Button) for consistent highlights/CTA styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "create",
+          "description": "Create the About page with structured sections describing ANANDVAN Farmhouse (story, vibe, ideal occasions) using on-brand English content."
+        },
+        {
+          "path": "frontend/src/pages/AmenitiesPage.tsx",
+          "operation": "create",
+          "description": "Create the Amenities page using structured cards/lists for amenities (e.g., lawn, seating, parking, indoor/outdoor areas, lighting). Use shadcn-ui Card/Badge components for amenity presentation; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/GalleryPage.tsx",
+          "operation": "create",
+          "description": "Create the Gallery page showing a responsive grid of the generated gallery images and implement an image preview/lightbox interaction. Use shadcn-ui Dialog component for the modal image preview; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/LocationPage.tsx",
+          "operation": "create",
+          "description": "Create the Location/How to Reach page with structured travel hints and a visual section that uses the generated location illustration image."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "create",
+          "description": "Create the Contact page that includes contact details and the booking inquiry form (form implementation completed under REQ-3)."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire the created pages into the router and ensure navigation paths match the header links (Home, About, Amenities, Gallery, Location, Contact)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add a Contact/Booking Inquiry form with client-side validation and mailto submission; store contact details in a single editable config file.",
+      "acceptanceCriteria": [
+        "Contact form includes at least: Name, Phone (or Email), Date (optional), Message.",
+        "Validation prevents empty required fields and shows inline error messages.",
+        "On submit, the app opens the user’s email client via a prefilled mailto: link containing the inquiry details.",
+        "Contact details are stored in a single constants/config object/file so they can be easily edited later."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/config/siteConfig.ts",
+          "operation": "create",
+          "description": "Create a single configuration/constants file containing ANANDVAN Farmhouse contact placeholders (phone, email, address) and other reusable site metadata used across header/footer/pages."
+        },
+        {
+          "path": "frontend/src/components/contact/BookingInquiryForm.tsx",
+          "operation": "create",
+          "description": "Implement the booking inquiry form with client-side validation and inline error messages; on successful submit, construct and open a prefilled mailto: link including Name, Phone/Email, optional Date, and Message. Use shadcn-ui form-related components (e.g., Input, Textarea, Label, Button) for consistent styling; verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/pages/ContactPage.tsx",
+          "operation": "modify",
+          "description": "Render the configurable contact details from frontend/src/config/siteConfig.ts and include the BookingInquiryForm component in the Contact page layout."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Read and display the configurable contact details from frontend/src/config/siteConfig.ts so contact info is consistent and editable in one place."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Define and apply a coherent rustic/nature visual theme (earthy colors, typography, spacing, buttons, cards) and avoid blue/purple default palette.",
+      "acceptanceCriteria": [
+        "All pages share consistent typography scale, button styles, and card styles.",
+        "Primary/secondary colors are used consistently for actions, headings, and accents.",
+        "The site visually reads as a farmhouse/nature brand (warm, earthy, rustic feel) rather than a generic tech theme."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define global theme tokens (CSS variables used by Tailwind/shadcn-ui) with a warm, earthy palette (no blue/purple defaults), plus base typography and spacing defaults for a rustic/nature brand."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Adjust Tailwind theme extensions (if needed) to support the ANANDVAN Farmhouse rustic design system (e.g., brand accent colors, shadows, radii) while staying consistent with CSS variable-based theming."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteLayout.tsx",
+          "operation": "modify",
+          "description": "Apply consistent layout spacing, section styles, and reusable content wrappers so all pages share coherent typography scale, button styles, and card styles."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add SEO and sharing metadata (title, description, favicon, Open Graph tags) using ANANDVAN Farmhouse branding.",
+      "acceptanceCriteria": [
+        "Browser tab title and meta description reflect ANANDVAN Farmhouse.",
+        "A favicon is configured and loads in the browser.",
+        "Open Graph tags are set so link previews show a site title, description, and image."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update document metadata: set an ANANDVAN Farmhouse title, add meta description, configure favicon referencing frontend/public/assets/generated/anandvan-favicon.dim_64x64.png, and set Open Graph tags including image referencing frontend/public/assets/generated/anandvan-og.dim_1200x630.png."
+        },
+        {
+          "path": "frontend/src/config/siteConfig.ts",
+          "operation": "modify",
+          "description": "Add reusable site title/description values for consistent branding across UI and metadata."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Add required static images under frontend/public/assets/generated and use them in the UI (hero, logo, gallery, location illustration, favicon, Open Graph).",
+      "acceptanceCriteria": [
+        "All generated images exist under frontend/public/assets/generated and are referenced directly by the frontend.",
+        "Home page hero section uses the generated hero image.",
+        "Header/footer uses the generated logo (or wordmark).",
+        "Gallery page displays the generated gallery images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/anandvan-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated rustic farmhouse logo/wordmark image asset at frontend/public/assets/generated/anandvan-logo.dim_512x512.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-hero.dim_1920x1080.png",
+          "operation": "create",
+          "description": "Add the generated wide hero banner image asset at frontend/public/assets/generated/anandvan-hero.dim_1920x1080.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-gallery-01.dim_1600x1200.png",
+          "operation": "create",
+          "description": "Add generated gallery image asset at frontend/public/assets/generated/anandvan-gallery-01.dim_1600x1200.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-gallery-02.dim_1600x1200.png",
+          "operation": "create",
+          "description": "Add generated gallery image asset at frontend/public/assets/generated/anandvan-gallery-02.dim_1600x1200.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-gallery-03.dim_1600x1200.png",
+          "operation": "create",
+          "description": "Add generated gallery image asset at frontend/public/assets/generated/anandvan-gallery-03.dim_1600x1200.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-location-illustration.dim_1600x900.png",
+          "operation": "create",
+          "description": "Add the generated location illustration asset at frontend/public/assets/generated/anandvan-location-illustration.dim_1600x900.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-favicon.dim_64x64.png",
+          "operation": "create",
+          "description": "Add the generated favicon asset at frontend/public/assets/generated/anandvan-favicon.dim_64x64.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/anandvan-og.dim_1200x630.png",
+          "operation": "create",
+          "description": "Add the generated Open Graph preview image asset at frontend/public/assets/generated/anandvan-og.dim_1200x630.png."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteHeader.tsx",
+          "operation": "modify",
+          "description": "Render the generated logo in the header using frontend/public/assets/generated/anandvan-logo.dim_512x512.png and ensure it links back to the Home route."
+        },
+        {
+          "path": "frontend/src/components/layout/SiteFooter.tsx",
+          "operation": "modify",
+          "description": "Render the generated logo (or a small mark) in the footer using frontend/public/assets/generated/anandvan-logo.dim_512x512.png for consistent branding."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Use frontend/public/assets/generated/anandvan-hero.dim_1920x1080.png as the Home page hero background/hero media."
+        },
+        {
+          "path": "frontend/src/pages/GalleryPage.tsx",
+          "operation": "modify",
+          "description": "Display frontend/public/assets/generated/anandvan-gallery-01.dim_1600x1200.png, frontend/public/assets/generated/anandvan-gallery-02.dim_1600x1200.png, and frontend/public/assets/generated/anandvan-gallery-03.dim_1600x1200.png in a responsive grid with modal preview."
+        },
+        {
+          "path": "frontend/src/pages/LocationPage.tsx",
+          "operation": "modify",
+          "description": "Use frontend/public/assets/generated/anandvan-location-illustration.dim_1600x900.png as a visual element on the Location/How to Reach page."
+        }
+      ]
+    }
+  ]
+}

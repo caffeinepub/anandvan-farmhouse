@@ -1,0 +1,18 @@
+{
+  "frontend/src/index.css": "Global styles with warm, earthy OKLCH color palette for farmhouse theme (terracotta, sage green, golden accents) and typography setup using Georgia serif for headings.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom farmhouse design tokens, warm shadow utilities, and serif/sans font families.",
+  "frontend/index.html": "HTML entry point with SEO metadata, Open Graph tags, favicon, and social media preview configuration for ANANDVAN Farmhouse.",
+  "frontend/src/config/siteConfig.ts": "Centralized configuration file containing site metadata, contact information (phone, email, address), and social media links.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup defining all routes (Home, About, Amenities, Gallery, Location, Contact) wrapped in SiteLayout.",
+  "frontend/src/components/layout/SiteLayout.tsx": "Shared layout wrapper component that renders header, main content area, and footer on all pages.",
+  "frontend/src/components/layout/SiteHeader.tsx": "Responsive header with logo, desktop navigation menu, mobile sheet menu, and \"Book Now\" CTA button.",
+  "frontend/src/components/layout/SiteFooter.tsx": "Footer component with branding, quick links, contact information, social media icons, and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/pages/HomePage.tsx": "Home page with hero section, feature highlights, about preview, and CTA sections showcasing ANANDVAN Farmhouse.",
+  "frontend/src/pages/AboutPage.tsx": "About page detailing ANANDVAN's story, core values, and ideal occasions for visiting the farmhouse.",
+  "frontend/src/pages/AmenitiesPage.tsx": "Amenities page displaying categorized facilities (outdoor, indoor, events, dining, connectivity, parking) with highlights and additional features.",
+  "frontend/src/pages/GalleryPage.tsx": "Gallery page with responsive image grid and Dialog-based lightbox for viewing full-size images with titles.",
+  "frontend/src/pages/LocationPage.tsx": "Location page with travel directions by car/train/air, nearby landmarks, and location illustration visual.",
+  "frontend/src/pages/ContactPage.tsx": "Contact page with contact information cards, booking inquiry form, and FAQ section.",
+  "frontend/src/components/contact/BookingInquiryForm.tsx": "Booking inquiry form component with client-side validation that opens mailto link with prefilled inquiry details on submit.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks (currently empty as backend has no methods)."
+}

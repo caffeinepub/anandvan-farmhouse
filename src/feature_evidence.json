@@ -1,0 +1,132 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-responsive-multi-page-marketing-website-for-anandvan-farmhouse-with-a-consistent-header-navigation-and-footer",
+      "featureTitle": "Create a responsive, multi-page marketing website for “ANANDVAN Farmhouse” with a consistent header navigation and footer.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/layout/SiteFooter.tsx",
+        "frontend/src/components/layout/SiteHeader.tsx",
+        "frontend/src/components/layout/SiteLayout.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-core-pages-sections-suitable-for-a-farmhouse-business-website-home-hero-highlights-about-amenities-gallery-location-how-to-reach-and-contact-booking-inquiry",
+      "featureTitle": "Implement core pages/sections suitable for a farmhouse business website: Home (hero + highlights), About, Amenities, Gallery, Location/How to Reach, and Contact/Booking Inquiry.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/AboutPage.tsx",
+        "frontend/src/pages/AmenitiesPage.tsx",
+        "frontend/src/pages/ContactPage.tsx",
+        "frontend/src/pages/GalleryPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/LocationPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-contact-booking-inquiry-form-with-client-side-validation-that-can-be-submitted-via-a-mailto-link-no-third-party-email-integration-and-also-display-contact-details-phone-email-address-as-configurable-placeholders-in-code",
+      "featureTitle": "Add a Contact/Booking Inquiry form with client-side validation that can be submitted via a mailto: link (no third-party email integration), and also display contact details (phone, email, address) as configurable placeholders in code.",
+      "files": [
+        "frontend/src/components/contact/BookingInquiryForm.tsx",
+        "frontend/src/components/layout/SiteFooter.tsx",
+        "frontend/src/config/siteConfig.ts",
+        "frontend/src/pages/ContactPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-define-and-apply-one-coherent-visual-theme-for-anandvan-farmhouse-across-the-site-colors-typography-spacing-buttons-cards-choose-a-distinct-style-appropriate-for-a-rustic-nature-farmhouse-brand-and-avoid-a-blue-purple-default-palette",
+      "featureTitle": "Define and apply one coherent visual theme for ANANDVAN Farmhouse across the site (colors, typography, spacing, buttons, cards). Choose a distinct style appropriate for a rustic/nature farmhouse brand and avoid a blue/purple default palette.",
+      "files": [
+        "frontend/src/components/layout/SiteLayout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-basic-seo-and-sharing-metadata-for-the-website-title-description-favicon-and-open-graph-image-using-anandvan-farmhouse-branding",
+      "featureTitle": "Add basic SEO and sharing metadata for the website (title, description, favicon, and Open Graph image) using ANANDVAN Farmhouse branding.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/config/siteConfig.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-generate-required-static-images-and-render-them-as-static-assets-from-frontend-public-assets-generated-using-them-in-the-ui-hero-image-logo-and-a-small-set-of-gallery-images",
+      "featureTitle": "Generate required static images and render them as static assets from frontend/public/assets/generated, using them in the UI (hero image, logo, and a small set of gallery images).",
+      "files": [
+        "frontend/src/components/layout/SiteFooter.tsx",
+        "frontend/src/components/layout/SiteHeader.tsx",
+        "frontend/src/pages/GalleryPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/LocationPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

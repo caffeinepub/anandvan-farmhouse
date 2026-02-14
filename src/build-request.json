@@ -1,0 +1,140 @@
+{
+  "kind": "build_request",
+  "title": "Marketing website for ANANDVAN Farmhouse",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a responsive, multi-page marketing website for “ANANDVAN Farmhouse” with a consistent header navigation and footer.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Site includes a header with navigation and a footer visible on all pages.",
+        "Layout is responsive and usable on mobile, tablet, and desktop.",
+        "All user-facing text is in English and references “ANANDVAN Farmhouse” branding."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement core pages/sections suitable for a farmhouse business website: Home (hero + highlights), About, Amenities, Gallery, Location/How to Reach, and Contact/Booking Inquiry.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can navigate to Home, About, Amenities, Gallery, Location, and Contact from the main navigation.",
+        "Each page contains structured content blocks (headings, paragraphs, lists/cards) rather than placeholder lorem ipsum.",
+        "Gallery page displays a grid of images with a basic lightbox/preview interaction (modal view) or equivalent image enlargement."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add a Contact/Booking Inquiry form with client-side validation that can be submitted via a mailto: link (no third-party email integration), and also display contact details (phone, email, address) as configurable placeholders in code.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form includes at least: Name, Phone (or Email), Date (optional), Message.",
+        "Validation prevents empty required fields and shows inline error messages.",
+        "On submit, the app opens the user’s email client via a prefilled mailto: link containing the inquiry details.",
+        "Contact details are stored in a single constants/config object/file so they can be easily edited later."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Define and apply one coherent visual theme for ANANDVAN Farmhouse across the site (colors, typography, spacing, buttons, cards). Choose a distinct style appropriate for a rustic/nature farmhouse brand and avoid a blue/purple default palette.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages share consistent typography scale, button styles, and card styles.",
+        "Primary/secondary colors are used consistently for actions, headings, and accents.",
+        "The site visually reads as a farmhouse/nature brand (warm, earthy, rustic feel) rather than a generic tech theme."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add basic SEO and sharing metadata for the website (title, description, favicon, and Open Graph image) using ANANDVAN Farmhouse branding.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Browser tab title and meta description reflect ANANDVAN Farmhouse.",
+        "A favicon is configured and loads in the browser.",
+        "Open Graph tags are set so link previews show a site title, description, and image."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Generate required static images and render them as static assets from frontend/public/assets/generated, using them in the UI (hero image, logo, and a small set of gallery images).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Create website for my farmhouse ANANDVAN farmhouse"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All generated images exist under frontend/public/assets/generated and are referenced directly by the frontend.",
+        "Home page hero section uses the generated hero image.",
+        "Header/footer uses the generated logo (or wordmark).",
+        "Gallery page displays the generated gallery images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui or any other immutable paths defined by the system.",
+    "No third-party authentication providers; only Internet Identity is supported (not required for this website).",
+    "No third-party email service integration; contact submission must not depend on external providers."
+  ],
+  "nonGoals": [
+    "Implementing real-time chat, push notifications, or SMS messaging.",
+    "Integrating external booking engines or payment providers.",
+    "Building an admin dashboard or CMS for content editing (content can be code-configured)."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Rustic farmhouse logo/wordmark with nature accents (anandvan-logo.dim_512x512.png)",
+      "Wide hero banner showing a serene farmhouse setting with greenery, warm golden-hour lighting (anandvan-hero.dim_1920x1080.png)",
+      "Gallery photo: cozy outdoor seating / lawn setup in warm earthy tones (anandvan-gallery-01.dim_1600x1200.png)",
+      "Gallery photo: farmhouse exterior with plants/trees, rustic vibe (anandvan-gallery-02.dim_1600x1200.png)",
+      "Gallery photo: evening ambience with lights/fairylights, inviting mood (anandvan-gallery-03.dim_1600x1200.png)",
+      "Simple map-style illustration background (no real map data) indicating “Location” concept with roads/landmarks icons (anandvan-location-illustration.dim_1600x900.png)",
+      "Favicon icon derived from the logo mark (anandvan-favicon.dim_64x64.png)",
+      "Open Graph preview image with logo + scenic background (anandvan-og.dim_1200x630.png)"
+    ],
+    "edits": []
+  }
+}
